@@ -1,0 +1,8 @@
+ALTER TABLE email
+    ALTER COLUMN created_at DROP NOT NULL;
+
+ALTER TABLE email
+    ALTER COLUMN updated_at DROP NOT NULL;
+
+ALTER TABLE tag
+    ALTER COLUMN updated_at DROP NOT NULL;
